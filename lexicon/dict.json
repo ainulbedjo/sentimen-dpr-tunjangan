@@ -1,0 +1,307 @@
+{
+  "dpr": [
+    "dewan",
+    "wakil rakyat",
+    "legislatif",
+    "parlemen"
+  ],
+  "tunjangan": [
+    "insentif",
+    "fasilitas",
+    "tambahan gaji",
+    "benefit"
+  ],
+  "tunjangan rumah": [
+    "rumah dinas",
+    "fasilitas rumah",
+    "hunian dinas"
+  ],
+  "kenaikan": [
+    "peningkatan",
+    "kenaikkan",
+    "penambahan",
+    "lonjakan"
+  ],
+  "kebijakan": [
+    "aturan",
+    "regulasi",
+    "keputusan",
+    "ketentuan"
+  ],
+  "pemerintah": [
+    "negara",
+    "penguasa",
+    "otoritas"
+  ],
+  "rakyat": [
+    "masyarakat",
+    "warga",
+    "publik"
+  ],
+  "publik": [
+    "masyarakat",
+    "umum",
+    "rakyat"
+  ],
+  "anggaran": [
+    "dana",
+    "biaya",
+    "alokasi",
+    "APBN"
+  ],
+  "uang": [
+    "dana",
+    "modal",
+    "anggaran"
+  ],
+  "pajak": [
+    "iuran",
+    "kontribusi rakyat"
+  ],
+  "korupsi": [
+    "penyelewengan",
+    "penyalahgunaan",
+    "penggelapan",
+    "suap",
+    "gratifikasi"
+  ],
+  "jarah": [
+    "rampas",
+    "ambil paksa",
+    "menguras"
+  ],
+  "protes": [
+    "penolakan",
+    "kritik",
+    "kecaman"
+  ],
+  "kritik": [
+    "kecaman",
+    "sindiran",
+    "celaan"
+  ],
+  "keadilan": [
+    "kesetaraan",
+    "kewajaran",
+    "kejujuran"
+  ],
+  "tidak adil": [
+    "zalim",
+    "sewenang-wenang",
+    "tidak wajar"
+  ],
+  "serakah": [
+    "rakus",
+    "tamak",
+    "egois"
+  ],
+  "rakus": [
+    "serakah",
+    "tamak"
+  ],
+  "rugi": [
+    "dirugikan",
+    "kehilangan"
+  ],
+  "buruk": [
+    "jelek",
+    "negatif",
+    "tidak baik"
+  ],
+  "baik": [
+    "positif",
+    "bagus"
+  ],
+  "setuju": [
+    "mendukung",
+    "sepakat"
+  ],
+  "menolak": [
+    "tidak setuju",
+    "menentang"
+  ],
+  "kecewa": [
+    "kesal",
+    "marah",
+    "geram"
+  ],
+  "marah": [
+    "emosi",
+    "kesal",
+    "geram"
+  ],
+  "geram": [
+    "marah",
+    "kesal"
+  ],
+  "bohong": [
+    "tipu",
+    "palsu"
+  ],
+  "janji": [
+    "komitmen",
+    "ucapan"
+  ],
+  "transparan": [
+    "terbuka",
+    "jelas"
+  ],
+  "tertutup": [
+    "rahasia",
+    "tidak terbuka"
+  ],
+  "elit": [
+    "pejabat",
+    "kalangan atas"
+  ],
+  "mewah": [
+    "wah",
+    "berlebihan"
+  ],
+  "layak": [
+    "pantas",
+    "wajar"
+  ],
+  "tidak layak": [
+    "tidak pantas",
+    "tidak wajar"
+  ],
+  "tuntutan 17+8": [
+    "tuntutan rakyat"
+  ],
+  "tunjangan rumah dpr": [
+    "fasilitas rumah dpr"
+  ],
+  "jarah rumah": [
+    "rampas rumah",
+    "ambil paksa rumah"
+  ],
+  "media sosial": [
+    "sosmed",
+    "platform online"
+  ],
+  "x": [
+    "twitter"
+  ],
+  "netizen": [
+    "warganet",
+    "pengguna"
+  ],
+  "viral": [
+    "ramai",
+    "trending"
+  ],
+  "isu": [
+    "permasalahan",
+    "topik"
+  ],
+  "masalah": [
+    "persoalan",
+    "isu"
+  ],
+  "data": [
+    "informasi",
+    "fakta"
+  ],
+  "bukti": [
+    "fakta",
+    "evidensi"
+  ],
+  "analisis": [
+    "pengkajian",
+    "penelaahan"
+  ],
+  "sentimen": [
+    "opini",
+    "pandangan"
+  ],
+  "negatif": [
+    "buruk",
+    "jelek"
+  ],
+  "positif": [
+    "baik",
+    "bagus"
+  ],
+  "netral": [
+    "biasa",
+    "seimbang"
+  ],
+  "orang": [
+    "individu",
+    "seseorang"
+  ],
+  "banyak": [
+    "banyak sekali",
+    "jumlah besar"
+  ],
+  "sedikit": [
+    "minim",
+    "jumlah kecil"
+  ],
+  "semua": [
+    "seluruh",
+    "keseluruhan"
+  ],
+  "sebagian": [
+    "beberapa"
+  ],
+  "sering": [
+    "kerap",
+    "acap"
+  ],
+  "jarang": [
+    "kadang-kadang"
+  ],
+  "sudah": [
+    "telah"
+  ],
+  "belum": [
+    "tidak belum"
+  ],
+  "harus": [
+    "wajib",
+    "perlu"
+  ],
+  "tidak": [
+    "bukan"
+  ],
+  "sangat": [
+    "amat",
+    "terlalu"
+  ],
+  "cukup": [
+    "lumayan",
+    "memadai"
+  ],
+  "lebih": [
+    "tambahan",
+    "ekstra"
+  ],
+  "kurang": [
+    "minim"
+  ],
+  "benar": [
+    "tepat",
+    "valid"
+  ],
+  "salah": [
+    "keliru"
+  ],
+  "jelas": [
+    "terang",
+    "gamblang"
+  ],
+  "aneh": [
+    "janggal",
+    "tidak wajar"
+  ],
+  "parah": [
+    "berat",
+    "serius"
+  ],
+  "normal": [
+    "wajar",
+    "biasa"
+  ]
+}

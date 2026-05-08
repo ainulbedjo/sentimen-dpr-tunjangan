@@ -1,0 +1,5 @@
+﻿Metric,Pengujian 1,Pengujian 2,Pengujian 3,Pengujian 4,Pengujian 5,Selisih Pengujian 1 & 2
+Accuracy,71.93%,81.93%,78.65%,79.81%,77.06%,10.00%
+Precision,76.78%,82.03%,79.21%,80.69%,77.81%,5.25%
+Recall,71.93%,81.93%,78.65%,79.81%,77.06%,10.00%
+F1-Score,73.32%,81.97%,78.55%,79.67%,76.91%,8.65%
